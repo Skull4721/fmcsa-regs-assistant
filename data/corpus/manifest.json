@@ -1,0 +1,39 @@
+{
+  "title": 49,
+  "as_of": "2026-12-03",
+  "retrieved_on": "2026-12-05",
+  "source": "Electronic Code of Federal Regulations (eCFR), Office of the Federal Register / GPO",
+  "source_api": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-03/title-49.xml",
+  "license": "Public domain. The CFR is a work of the United States Government (17 U.S.C. 105).",
+  "capture_method": "The sandbox used to build this repo could not reach ecfr.gov directly, so each section was opened in a browser from the eCFR versioner API (/api/versioner/v1/full/...) or renderer API (/api/renderer/v1/content/enhanced/...) and saved in eCFR's XML element structure (DIV5/DIV6/DIV8/HEAD/P/I/CITA). Regulation wording was copied as published; it was not rewritten. Run `python -m regs_assistant ingest` on a machine with eCFR access to rebuild the corpus straight from the API.",
+  "omitted": [
+    "Graph-grid images and the specimen-grid example (EXTRACT) in § 395.8",
+    "Editorial notes (EDNOTE) and amendment citations for some sections",
+    "§ 395.1 paragraphs (u) onward (excerpt covers (a) through (t))"
+  ],
+  "sections": [
+    {"section": "382.201", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=382&subpart=B"},
+    {"section": "382.205", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=382&subpart=B"},
+    {"section": "382.207", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=382&subpart=B"},
+    {"section": "382.209", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=382&subpart=B"},
+    {"section": "382.211", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=382&subpart=B"},
+    {"section": "382.213", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=382&subpart=B"},
+    {"section": "382.215", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=382&subpart=B"},
+    {"section": "382.217", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=382&subpart=B"},
+    {"section": "391.11", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=391&section=391.11"},
+    {"section": "391.45", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=391&section=391.45"},
+    {"section": "392.3", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=392&section=392.3"},
+    {"section": "392.5", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=392&section=392.5"},
+    {"section": "392.16", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=392&section=392.16"},
+    {"section": "392.80", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=392&section=392.80"},
+    {"section": "392.82", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=392&section=392.82"},
+    {"section": "395.1", "source_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-03/title-49.xml?part=395&section=395.1", "excerpt": "(a)-(t)"},
+    {"section": "395.2", "source_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-03/title-49.xml?part=395&section=395.2"},
+    {"section": "395.3", "source_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-03/title-49.xml?part=395&section=395.3"},
+    {"section": "395.5", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=395&section=395.5"},
+    {"section": "395.8", "source_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-03/title-49.xml?part=395&section=395.8"},
+    {"section": "395.13", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=395&section=395.13"},
+    {"section": "396.11", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=396&section=396.11"},
+    {"section": "396.13", "source_url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/2026-12-03/title-49?part=396&section=396.13"}
+  ]
+}

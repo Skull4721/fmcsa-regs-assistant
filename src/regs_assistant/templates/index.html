@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if q %}{{ q }} · {% endif %}FMCSA Regs Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>FMCSA Regs Assistant</h1>
+    <p class="sub">Answers from 49 CFR with the exact regulation text and § citation. Text as of <strong>{{ as_of }}</strong> · {{ sections }} sections · retrieval: {{ mode }}</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <form class="ask" method="get" action="/">
+    <label for="q" class="sr-only">Your question</label>
+    <input id="q" name="q" type="text" value="{{ q }}" placeholder="e.g. How does the 34 hour restart work?" maxlength="500" autofocus>
+    {% if llm_available %}
+    <label class="llm"><input type="checkbox" name="llm" value="true" {% if llm %}checked{% endif %}> LLM summary</label>
+    {% endif %}
+    <button type="submit">Ask</button>
+  </form>
+
+  {% if not answer %}
+  <section class="examples">
+    <h2>Try one</h2>
+    <ul>
+      {% for e in examples %}<li><a href="/?q={{ e | urlencode }}">{{ e }}</a></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if answer %}
+    {% if not answer.found %}
+    <section class="card notfound">
+      <h2>I can't find that in the regulations.</h2>
+      <p>The bundled text did not contain a passage that matches this question well enough, so no answer is given rather than a guess.</p>
+      {% if answer.reason %}<p class="muted">Why: {{ answer.reason }}</p>{% endif %}
+      <p class="muted">This tool covers selected sections of 49 CFR Parts 382, 391, 392, 395 and 396. Search the full text on <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B" rel="noopener">eCFR</a>.</p>
+    </section>
+    {% else %}
+    <section class="card summary">
+      <h2>Answer</h2>
+      {% if answer.llm_text %}
+        <p class="llmtext">{{ answer.llm_text }}</p>
+        <p class="muted">LLM summary, citations checked against the retrieved passages below.</p>
+      {% else %}
+        <p>{{ answer.summary }}</p>
+        <p class="muted">Extractive summary built only from the passages below.</p>
+      {% endif %}
+      {% for w in answer.warnings %}<p class="warn">{{ w }}</p>{% endfor %}
+      {% if answer.expansions %}<p class="muted small">Also searched for: {{ answer.expansions | join("; ") }}</p>{% endif %}
+    </section>
+
+    {% for p in answer.passages %}
+    <article class="card passage">
+      <header>
+        <a class="cite" href="{{ p.chunk.url }}" rel="noopener">{{ p.citation }}</a>
+        <span class="heading">{{ p.chunk.section_heading }}</span>
+      </header>
+      {% if p.context %}<p class="context">{{ p.context }}</p>{% endif %}
+      <div class="regtext">{{ p.highlighted_html | safe }}</div>
+      <footer>Text as of {{ answer.as_of }} · <a href="{{ p.chunk.url }}" rel="noopener">Read on eCFR</a></footer>
+    </article>
+    {% endfor %}
+    {% endif %}
+  {% endif %}
+
+  <p class="disclaimer">{{ disclaimer }} Source: eCFR (public domain, U.S. Government work).</p>
+</main>
+</body>
+</html>

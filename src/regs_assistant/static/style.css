@@ -1,0 +1,31 @@
+:root { --ink:#1d2430; --muted:#5b6575; --line:#d9dee6; --bg:#f5f6f8; --accent:#1f4e8c; --mark:#ffe58a; --warn:#8a4b00; }
+* { box-sizing: border-box; }
+body { margin:0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+.top { background:#14233b; color:#fff; padding: 22px 0 18px; }
+.top h1 { margin:0; font-size: 24px; letter-spacing: .2px; }
+.top .sub { margin:6px 0 0; color:#c9d3e3; font-size:14px; }
+.ask { display:flex; gap:10px; margin: 22px 0; align-items:center; }
+.ask input[type=text] { flex:1; padding: 12px 14px; font-size:16px; border:1px solid var(--line); border-radius:8px; }
+.ask button { padding: 12px 20px; font-size:16px; border:0; border-radius:8px; background:var(--accent); color:#fff; cursor:pointer; }
+.ask .llm { font-size:14px; color:var(--muted); white-space:nowrap; }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 20px; margin: 0 0 16px; }
+.card h2 { margin: 0 0 8px; font-size:18px; }
+.summary { border-left: 4px solid var(--accent); }
+.notfound { border-left: 4px solid #9aa3b0; }
+.passage header { display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; margin-bottom:8px; }
+.cite { font-weight:700; color:var(--accent); text-decoration:none; font-size:17px; }
+.heading { color:var(--muted); font-size:14px; }
+.context { color:var(--muted); font-size:14px; border-left:2px solid var(--line); padding-left:10px; margin:0 0 8px; }
+.regtext { white-space: pre-line; font-family: Georgia, "Times New Roman", serif; font-size:16px; }
+mark { background: var(--mark); padding: 0 1px; border-radius:2px; }
+.passage footer { margin-top:10px; font-size:13px; color:var(--muted); }
+.muted { color:var(--muted); font-size:14px; }
+.small { font-size:13px; }
+.warn { color:var(--warn); font-size:14px; }
+.examples ul { padding-left: 18px; columns: 2; }
+.examples li { margin: 4px 0; }
+.examples a { color: var(--accent); }
+.disclaimer { font-size:13px; color:var(--muted); border-top:1px solid var(--line); padding: 14px 0 30px; margin-top: 24px; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+@media (max-width: 640px) { .examples ul { columns:1; } .ask { flex-wrap: wrap; } }

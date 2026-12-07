@@ -1,0 +1,52 @@
+{"id": "q01", "question": "How many hours can I drive after 10 hours off duty?", "expected": ["395.3"], "topic": "hos"}
+{"id": "q02", "question": "What is the 14 hour rule for property-carrying drivers?", "expected": ["395.3"], "topic": "hos"}
+{"id": "q03", "question": "When do I need to take my 30 minute break?", "expected": ["395.3"], "topic": "hos"}
+{"id": "q04", "question": "Does on duty not driving time count toward the 30-minute break?", "expected": ["395.3"], "topic": "hos"}
+{"id": "q05", "question": "How does the 34 hour restart work?", "expected": ["395.3"], "topic": "hos"}
+{"id": "q06", "question": "Our company runs trucks every day, what is my weekly limit, 70 hours in 8 days?", "expected": ["395.3"], "topic": "hos"}
+{"id": "q07", "question": "How does the split sleeper berth 7/3 work?", "expected": ["395.1"], "topic": "hos"}
+{"id": "q08", "question": "Can I ride in the passenger seat and count it with sleeper berth time?", "expected": ["395.1", "395.2"], "topic": "hos"}
+{"id": "q09", "question": "Bad weather like snow slowed me down, can I drive extra hours?", "expected": ["395.1"], "topic": "hos"}
+{"id": "q10", "question": "Do I need an ELD or logs if I stay within the 150 air-mile radius short haul?", "expected": ["395.1"], "topic": "hos"}
+{"id": "q11", "question": "What is the 16 hour exception for drivers who return to their work reporting location?", "expected": ["395.1"], "topic": "hos"}
+{"id": "q12", "question": "Does deadhead travel time at the direction of the carrier count as on duty?", "expected": ["395.1"], "topic": "hos"}
+{"id": "q13", "question": "Are drivers hauling agricultural commodities during harvest exempt from hours of service?", "expected": ["395.1"], "topic": "hos"}
+{"id": "q14", "question": "What are the hours of service rules in Alaska?", "expected": ["395.1"], "topic": "hos"}
+{"id": "q15", "question": "Is waiting at the shipper to get loaded considered on-duty time?", "expected": ["395.2"], "topic": "definitions"}
+{"id": "q16", "question": "What is the definition of adverse driving conditions?", "expected": ["395.2"], "topic": "definitions"}
+{"id": "q17", "question": "Does time spent taking a drug test count as on duty?", "expected": ["395.2"], "topic": "definitions"}
+{"id": "q18", "question": "How many hours can a bus driver drive after 8 hours off?", "expected": ["395.5"], "topic": "hos"}
+{"id": "q19", "question": "How many days do I have to turn in my logbook to the carrier?", "expected": ["395.8"], "topic": "logs"}
+{"id": "q20", "question": "Who can still use paper logs instead of an ELD, like trucks older than model year 2000?", "expected": ["395.8"], "topic": "logs"}
+{"id": "q21", "question": "How many days of logs do I have to carry in the truck?", "expected": ["395.8", "395.13"], "topic": "logs"}
+{"id": "q22", "question": "How long does the motor carrier have to keep records of duty status and supporting documents?", "expected": ["395.8"], "topic": "logs"}
+{"id": "q23", "question": "Is it illegal to tamper with or unplug the ELD?", "expected": ["395.8"], "topic": "logs"}
+{"id": "q24", "question": "What duty statuses go on the log grid?", "expected": ["395.8"], "topic": "logs"}
+{"id": "q25", "question": "What happens if I get put out of service for hours of service?", "expected": ["395.13"], "topic": "enforcement"}
+{"id": "q26", "question": "What is the blood alcohol limit for CDL drivers?", "expected": ["382.201"], "topic": "alcohol"}
+{"id": "q27", "question": "How long before going on duty can I drink a beer?", "expected": ["392.5", "382.207"], "topic": "alcohol"}
+{"id": "q28", "question": "Can I have beer in the truck cab if it is not part of the load?", "expected": ["392.5"], "topic": "alcohol"}
+{"id": "q29", "question": "After an accident how long do I have to wait before drinking alcohol?", "expected": ["382.209"], "topic": "alcohol"}
+{"id": "q30", "question": "What happens if I refuse a random drug test?", "expected": ["382.211"], "topic": "drugs"}
+{"id": "q31", "question": "Can I drive while taking prescription medication?", "expected": ["382.213"], "topic": "drugs"}
+{"id": "q32", "question": "Can I smoke weed off duty and still drive a CMV?", "expected": ["382.213"], "topic": "drugs"}
+{"id": "q33", "question": "How old do you have to be to drive a CMV interstate?", "expected": ["391.11"], "topic": "qualifications"}
+{"id": "q34", "question": "Do I have to speak English to be a qualified driver?", "expected": ["391.11"], "topic": "qualifications"}
+{"id": "q35", "question": "How often do I need a DOT physical?", "expected": ["391.45"], "topic": "medical"}
+{"id": "q36", "question": "My medical card is for insulin treated diabetes, how long is it good for?", "expected": ["391.45"], "topic": "medical"}
+{"id": "q37", "question": "Can I keep driving if I am too tired or sick?", "expected": ["392.3"], "topic": "driving"}
+{"id": "q38", "question": "Is texting while stopped in traffic allowed?", "expected": ["392.80"], "topic": "driving"}
+{"id": "q39", "question": "Can I use a hand-held cell phone while driving a semi?", "expected": ["392.82"], "topic": "driving"}
+{"id": "q40", "question": "Do I have to wear a seat belt in the truck?", "expected": ["392.16"], "topic": "driving"}
+{"id": "q41", "question": "What items does the post-trip DVIR have to cover?", "expected": ["396.11"], "topic": "inspection"}
+{"id": "q42", "question": "What do I have to do on a pre-trip before driving?", "expected": ["396.13"], "topic": "inspection"}
+{"id": "q43", "question": "How long does the carrier keep driver vehicle inspection reports?", "expected": ["396.11"], "topic": "inspection"}
+{"id": "q44", "question": "Do I have to write a DVIR if I found no defects?", "expected": ["396.11"], "topic": "inspection"}
+{"id": "q45", "question": "What is the minimum tread depth for steer tires?", "expected": [], "topic": "out-of-scope"}
+{"id": "q46", "question": "How do I get a hazmat endorsement on my CDL?", "expected": [], "topic": "out-of-scope"}
+{"id": "q47", "question": "What is the speed limit for trucks in Texas?", "expected": [], "topic": "out-of-scope"}
+{"id": "q48", "question": "How much does a CDL school cost?", "expected": [], "topic": "out-of-scope"}
+{"id": "q49", "question": "What is the best truck stop in Wyoming?", "expected": [], "topic": "out-of-scope"}
+{"id": "q50", "question": "How do I report my Clearinghouse query consent?", "expected": [], "topic": "out-of-scope"}
+{"id": "q51", "question": "What is the IFTA fuel tax filing deadline?", "expected": [], "topic": "out-of-scope"}
+{"id": "q52", "question": "Recipe for chili", "expected": [], "topic": "out-of-scope"}
