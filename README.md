@@ -1,5 +1,7 @@
 # FMCSA Regs Assistant
 
+[![CI](https://github.com/Skull4721/fmcsa-regs-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Skull4721/fmcsa-regs-assistant/actions/workflows/ci.yml)
+
 A question-answering tool for the Federal Motor Carrier Safety Regulations (49 CFR). Every answer is the **exact regulation text with its § citation and a link to eCFR**. If the regulations don't cover the question, it says **"I can't find that in the regulations."** and does not guess.
 
 I wrote it as a CDL driver: drivers and dispatchers ask about these rules every day ("does the 34 restart reset my 70?", "how does the split sleeper work?"), and the answers usually come from memory or from a forum, not the regulation itself.
@@ -159,6 +161,24 @@ CI (`.github/workflows/ci.yml`) runs lint, tests with an 85% coverage floor, and
 - **Included (23 sections):** §§ 382.201–382.217 (alcohol and drug prohibitions), 391.11, 391.45, 392.3, 392.5, 392.16, 392.80, 392.82, 395.1 (paragraphs (a)–(t)), 395.2, 395.3, 395.5, 395.8, 395.13, 396.11 and 396.13. `data/corpus/manifest.json` lists each section's source URL.
 - **How it was captured:** the build sandbox could not reach ecfr.gov directly. Each section was opened in a browser from the eCFR versioner/renderer API and saved in eCFR's own XML structure (`DIV8`/`HEAD`/`P`/`I`). The wording is as published, including a typo in the original § 392.5(c) ("provisons"). No regulation text was written from memory.
 - **Left out:** graph-grid images and the worked example in § 395.8, editorial notes, § 395.1(u) onward, Part 383 (CDL) and Part 393 (equipment). `ingest` pulls all of them from the API.
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Language | Python 3.11+ |
+| Web | FastAPI, Uvicorn, Jinja2 |
+| Search | BM25 keyword retrieval with trucking synonyms, optional dense embeddings fused by reciprocal rank fusion |
+| Data | eCFR XML for 49 CFR Parts 382, 391, 392, 395 and 396 (parsed safely with defusedxml) |
+| Evaluation | Question set with retrieval accuracy reports |
+| Quality | pytest, Ruff |
+| CI | GitHub Actions |
+
+## What CI checks
+
+Every push and pull request runs [GitHub Actions](.github/workflows/ci.yml):
+
+- **Test**: Lint; Tests (includes the retrieval-quality gate); Evaluation report
 
 ## Design decisions and trade-offs
 
